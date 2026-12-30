@@ -1,6 +1,6 @@
 # Universal RGB Control
 
-A standalone Windows app that detects RGB hardware, explains what is actually controllable (and why not), diagnoses missing requirements, and drives lighting through one consistent interface. It is built from `UniversalRGB_Development_Plan.html`.
+A standalone Windows app that detects RGB hardware, explains what is actually controllable (and why not), diagnoses missing requirements, and drives lighting through one consistent interface.
 
 > One consistent RGB control interface over tested hardware backends — not an imaginary universal driver.
 
